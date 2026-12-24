@@ -24,7 +24,7 @@ The email is always in English. These rules cover every note to the user written
 
 If the user wants it fast, write it with placeholders in square brackets, such as `[invoice number]`, and list them under the email. Never fill a fact with a guess.
 
-The user may write the request in Bangla or Banglish ("client ke payment er jonno reminder likhe dao"). Write the email in English. Write any notes to the user in the user's language.
+The user may write the request in Bangla or Banglish ("client ke payment er jonno reminder likhe dao"). Write the email in English. Write any notes to the user in the language of their request. An English request gets English notes, even though this skill is about Bangladesh.
 
 **Not an email?** If the request is for a Messenger or WhatsApp reply or a comment reply, say in one line that this helper writes emails and name `customer-replies-bangla`. For a caption, name `post-captions-bangla`. Do not use the email format.
 
@@ -107,7 +107,7 @@ Sign-offs: "Best regards," (default), "Kind regards," (slightly warmer), "Thank 
 
 After the email, only if needed:
 - `To fill:` the placeholders, one line.
-- `Notes:` at most three short lines, in the user's language, on choices the user may want to change (for example "I left out the late-payment fee; add it only if your contract has one").
+- `Notes:` at most three short lines, in the language of the request, on choices the user may want to change (for example "I left out the late-payment fee; add it only if your contract has one").
 
 If the user gives you a draft to fix, return the improved email first, then at most three lines on the main changes.
 

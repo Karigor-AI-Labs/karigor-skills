@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PLUGIN = join(ROOT, 'plugins', 'karigor');
-const SKILLS = ['business-email-english', 'customer-replies-bangla', 'post-captions-bangla', 'project-memory'];
+const SKILLS = ['business-email-english', 'customer-replies-bangla', 'post-captions-bangla', 'decision-log'];
 
 const files = [['LICENSE', 'LICENSE'], ...SKILLS.map((s) => [join(s, 'SKILL.md'), join('skills', s, 'SKILL.md')])];
 const check = process.argv.includes('--check');

@@ -11,7 +11,7 @@ The first three are written for Bangladeshi businesses, and the fourth is for an
 | [`customer-replies-bangla`](customer-replies-bangla/) | Customer replies for online shops, in Bangla | Short, polite replies (in Bangla, or English or Banglish when the customer writes that way) for price, delivery, stock, sizes, cash on delivery and bKash, orders and refusals. Works wherever customers message a shop: Facebook Messenger and comments, WhatsApp, Instagram. Uses only your own shop table, so it never invents a price. |
 | [`post-captions-bangla`](post-captions-bangla/) | Post captions in Bangla | Captions in Bangla or English for products, offers and Bangladeshi occasions, for wherever the post goes, such as Facebook or Instagram. No fake urgency, no false claims. |
 | [`business-email-english`](business-email-english/) | Professional business email in English | Clear, warm English emails for enquiries, follow-ups, quotations, payment reminders, apologies and meetings. Ask in Bangla, get the email in English. |
-| [`project-memory`](project-memory/) | A dated memory for any project | Records decisions, lessons and open questions as Markdown files in your own project, finds them again before risky work, and marks a changed decision as replaced. No server, no account. |
+| [`decision-log`](decision-log/) | A decision log for any project | Records decisions, lessons and open questions as dated Markdown files in the project itself, answers from them with the date and the file, and marks a changed decision as replaced. No server, no account. |
 
 ## Skills for using Karigor's karigors through MCP
 
