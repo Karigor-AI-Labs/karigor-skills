@@ -2,6 +2,13 @@
 
 All notable changes to Karigor Skills. Dates are in Dhaka time.
 
+## 1.6.0 (24 December 2026)
+
+- New plugin, `karigor` 0.1.0, in `plugins/karigor`: one install that adds `project-memory`, `business-email-english`, `customer-replies-bangla` and `post-captions-bangla` to Claude. Skills only: no server, no hooks, no scripts, no account. The three MCP skills are not in it, because they need a Karigor account.
+- New skill, `project-memory`: keeps a project's decisions, lessons, facts and open questions as dated Markdown files in the user's own project, with 10 test cases. It asks before it creates a folder, never stores a password or key, and marks a changed decision as replaced instead of erasing it. It is not Karigor Memory and connects to nothing.
+- New `.claude-plugin/marketplace.json`, so Claude Code can install the plugin from this repository.
+- New `scripts/sync-plugin.mjs`: copies the four skills into the plugin folder, and with `--check` fails if a copy differs from its source.
+
 ## 1.5.1 (29 October 2026)
 
 - `meeting-karigor-mcp` fits the Agent Skills limit again. Its description was 1,032 characters, over the 1,024 the format allows, so an upload could refuse it. It is now 999 characters; the only words taken out are the list of assistants in brackets.

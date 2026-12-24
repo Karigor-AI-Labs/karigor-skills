@@ -2,7 +2,7 @@
 
 Every Karigor agent is engineered from skills: a written procedure, the rules it must follow, and the test cases it must pass. We engineer, evaluate and run the agents. The skills underneath, we give away.
 
-The first three are written for Bangladeshi businesses. The next three teach any AI assistant to use Karigor's own karigors through Karigor's MCP server. They are packaged for Claude, ChatGPT, Gemini, Codex and any tool that reads the open Agent Skills format. Free under CC BY 4.0, no sign-up.
+The first three are written for Bangladeshi businesses, and the fourth is for any project you work on with an AI assistant. The next three teach any AI assistant to use Karigor's own karigors through Karigor's MCP server. They are packaged for Claude, ChatGPT, Gemini, Codex and any tool that reads the open Agent Skills format. Free under CC BY 4.0, no sign-up.
 
 ## The skills
 
@@ -11,6 +11,7 @@ The first three are written for Bangladeshi businesses. The next three teach any
 | [`customer-replies-bangla`](customer-replies-bangla/) | Customer replies for online shops, in Bangla | Short, polite replies (in Bangla, or English or Banglish when the customer writes that way) for price, delivery, stock, sizes, cash on delivery and bKash, orders and refusals. Works wherever customers message a shop: Facebook Messenger and comments, WhatsApp, Instagram. Uses only your own shop table, so it never invents a price. |
 | [`post-captions-bangla`](post-captions-bangla/) | Post captions in Bangla | Captions in Bangla or English for products, offers and Bangladeshi occasions, for wherever the post goes, such as Facebook or Instagram. No fake urgency, no false claims. |
 | [`business-email-english`](business-email-english/) | Professional business email in English | Clear, warm English emails for enquiries, follow-ups, quotations, payment reminders, apologies and meetings. Ask in Bangla, get the email in English. |
+| [`project-memory`](project-memory/) | A dated memory for any project | Records decisions, lessons and open questions as Markdown files in your own project, finds them again before risky work, and marks a changed decision as replaced. No server, no account. |
 
 ## Skills for using Karigor's karigors through MCP
 
@@ -26,7 +27,7 @@ These need a Karigor account and an AI assistant connected to Karigor's MCP serv
 
 - **Written rules.** What to do, what never to do, and a check to run before anything is sent.
 - **A test suite.** Each skill's `examples.md` is its test suite: 10 or more cases, each with "Must" and "Must not" lines, including at least one request the skill must refuse or hand to another skill.
-- **Scored runs on more than one model.** Versions 1.0 and 1.1 were run against their test suites on a small model, as a stand-in for ChatGPT. The captions skill also had a full run on Gemini 3.8 Flash.
+- **Scored runs on more than one model.** Versions 1.0 and 1.1 of the first three skills were run against their test suites on a small model, as a stand-in for ChatGPT. The captions skill also had a full run on Gemini 3.8 Flash.
 - **Fixed from the failures.** Versions 1.1 and 1.2 changed the rules wherever a case failed. A failed case changes the skill, never the test.
 
 ## What is in each folder
@@ -40,7 +41,8 @@ These need a Karigor account and an AI assistant connected to Karigor's MCP serv
 
 ## How to use a skill
 
-- **Claude Code:** copy the skill folder to `~/.claude/skills/<skill-name>/`.
+- **Claude Code, four skills at once:** run `/plugin install karigor --marketplace Karigor-AI-Labs/karigor-skills`. The [`karigor` plugin](plugins/karigor/) holds the first four skills above and nothing that needs an account.
+- **Claude Code, one skill:** copy the skill folder to `~/.claude/skills/<skill-name>/`.
 - **Claude apps:** upload the skill's ZIP at Customize, Skills: press "+", then "+ Create skill", then "Upload a skill". The ZIP must hold the skill folder itself, not just its files. `node scripts/build-zips.mjs` builds one ZIP per skill into `dist/` (Node 18 or later, nothing to install) and stops if a skill breaks the Agent Skills rules, or if its front matter is not plain YAML in the strict form the script reads (an unquoted description holding ": " is refused, as YAML parsers refuse it).
 - **Claude on a phone, with one file:** download the skill's ZIP from this repository's latest release, for example `https://github.com/Karigor-AI-Labs/karigor-skills/releases/latest/download/meeting-karigor-mcp.zip`, and upload that one file at Customize, Skills as above, if your phone app shows that page. Anthropic documents it on claude.ai and in the desktop app; if your phone app does not show it, download the file again on a computer and do this one step there. A skill on your account then works in your phone chats too. If the upload is refused, send the exact message to hello@karigor.ai.
 - **ChatGPT:** open the skill's `chatgpt-instructions.md` and follow the steps there.

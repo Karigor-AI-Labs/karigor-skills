@@ -1,0 +1,12 @@
+{
+  "name": "karigor-skills",
+  "owner": { "name": "Karigor AI Labs", "email": "hello@karigor.ai" },
+  "description": "Plugins by Karigor AI Labs.",
+  "plugins": [
+    {
+      "name": "karigor",
+      "source": "./plugins/karigor",
+      "description": "Four working skills from Karigor AI Labs: a dated project memory in your own files, English business email, and customer replies and post captions in natural Bangladeshi Bangla."
+    }
+  ]
+}
