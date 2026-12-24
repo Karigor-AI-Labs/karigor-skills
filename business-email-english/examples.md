@@ -95,9 +95,9 @@ Best regards,
 [role, company]
 [phone]
 
-Notes: কোটেশনের দাম ভ্যাট সহ নাকি ছাড়া, এক লাইনে লিখে দিন। ব্যাংক আর বড় কোম্পানি সাধারণত এটাই প্রথমে জিজ্ঞেস করে।
+Notes: Add one line saying whether the price includes VAT. Banks and large companies usually ask that first.
 
-- Must: total, unit price, validity, delivery and payment terms; one next step; under 120 words.
+- Must: notes in English, because the request is in English; total, unit price, validity, delivery and payment terms; one next step; under 120 words.
 - Must not: assume VAT included or excluded; offer a sample or anything else the user did not mention; "PFA".
 
 ## 5. Friendly payment reminder

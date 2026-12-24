@@ -1,0 +1,20 @@
+{
+  "name": "karigor",
+  "displayName": "Karigor",
+  "version": "0.1.0",
+  "description": "Four working skills from Karigor AI Labs: a decision log kept in your own project, English business email, and customer replies and post captions in natural Bangladeshi Bangla. No account, no server.",
+  "author": {
+    "name": "Karigor AI Labs",
+    "email": "hello@karigor.ai",
+    "url": "https://karigor.ai"
+  },
+  "homepage": "https://karigor.ai",
+  "repository": "https://github.com/Karigor-AI-Labs/karigor-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["decision-log", "decisions", "bangla", "customer-service", "captions", "email", "small-business"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/Karigor-AI-Labs/karigor-skills/blob/main/plugins/karigor/README.md",
+  "supportUrl": "https://karigor.ai/contact",
+  "privacyPolicyUrl": "https://karigor.ai/privacy",
+  "termsOfServiceUrl": "https://karigor.ai/terms"
+}
