@@ -12,9 +12,9 @@
   "repository": "https://github.com/Karigor-AI-Labs/karigor-skills",
   "license": "CC-BY-4.0",
   "keywords": ["decision-log", "decisions", "bangla", "customer-service", "captions", "email", "small-business"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Karigor-AI-Labs/karigor-skills/blob/main/plugins/karigor/README.md",
   "supportUrl": "https://karigor.ai/contact",
-  "privacyPolicyUrl": "https://karigor.ai/privacy",
+  "privacyPolicyUrl": "https://github.com/Karigor-AI-Labs/karigor-skills/blob/main/plugins/karigor/PRIVACY.md",
   "termsOfServiceUrl": "https://karigor.ai/terms"
 }
