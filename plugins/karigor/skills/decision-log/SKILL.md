@@ -1,6 +1,6 @@
 ---
 name: decision-log
-description: "Keep a dated decision log inside the project's own files, so teammates and other tools can see what was decided, why, and what went wrong before. Use when the user says log this decision, add this to the decision log, record this decision or lesson in the project, what does the decision log say, why did we choose this, or what did we decide about something. Records decisions, lessons, facts and open questions with a date and a source, and marks a changed decision as replaced instead of erasing it. Separate from the assistant's own private memory. Writes only after the user agrees, and never stores passwords, keys or private personal details."
+description: "Keep a dated decision log inside the project's own files, so teammates and other tools can see what was decided, why, and what went wrong before. Use when the user says log this decision, add this to the decision log, record this decision or lesson in the project, what does the decision log say, why did we choose this, or what did we decide about something. Records decisions, lessons, facts and open questions with a date and a source, and marks a changed decision as replaced instead of erasing it. Separate from the assistant's own private memory. Write only after the user agrees, and leave out passwords, keys and private personal details."
 ---
 
 # Decision log
