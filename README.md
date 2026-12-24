@@ -2,7 +2,7 @@
 
 Every Karigor agent is engineered from skills: a written procedure, the rules it must follow, and the test cases it must pass. We engineer, evaluate and run the agents. The skills underneath, we give away.
 
-The first three are written for Bangladeshi businesses, and the fourth is for any project you work on with an AI assistant. The next three teach any AI assistant to use Karigor's own karigors through Karigor's MCP server. They are packaged for Claude, ChatGPT, Gemini, Codex and any tool that reads the open Agent Skills format. Free under CC BY 4.0, no sign-up.
+The first three are written for Bangladeshi businesses, and the fourth is for any project you work on with an AI assistant. The next three teach any AI assistant to use Karigor's own karigors through Karigor's MCP server. They are packaged for Claude, ChatGPT, Gemini, Codex and any tool that reads the open Agent Skills format. `decision-log` has no ChatGPT or Gemini version, because it needs an assistant that can write files. Free under CC BY 4.0, no sign-up.
 
 ## The skills
 
@@ -33,7 +33,7 @@ These need a Karigor account and an AI assistant connected to Karigor's MCP serv
 ## What is in each folder
 
 - `SKILL.md`: the skill itself, in the open Agent Skills format. Claude, Codex and other tools that read this format can use it directly.
-- `chatgpt-instructions.md`: the same skill as instructions you paste into a ChatGPT Custom GPT, a Project, or a new chat. Includes a short guide in Bangla. For the three MCP skills: in ChatGPT, Karigor's tools work only in a chat where you picked Karigor with @; paste the box as that chat's first message. A Custom GPT, a Project or a Gem with the box guides you through the app only.
+- `chatgpt-instructions.md` (in every skill except `decision-log`): the same skill as instructions you paste into a ChatGPT Custom GPT, a Project, or a new chat. Includes a short guide in Bangla. For the three MCP skills: in ChatGPT, Karigor's tools work only in a chat where you picked Karigor with @; paste the box as that chat's first message. A Custom GPT, a Project or a Gem with the box guides you through the app only.
 - `examples.md`: the test suite. If the assistant's answers meet every "Must" and "Must not" line, the skill is working.
 - `README.md`: who it is for and how to start.
 - `setup-prompt.md` (in `meeting-karigor-mcp`): a prompt, in English and in Bangla, that a new user pastes into their own AI to connect Karigor's MCP server and install the skill, step by step.
@@ -52,7 +52,7 @@ These need a Karigor account and an AI assistant connected to Karigor's MCP serv
 ## Principles every skill follows
 
 - **Never invent facts.** Prices, stock, dates and numbers come from you. Where something is missing, the skill leaves a visible gap like `[price]` and tells you what to fill.
-- **Bangladesh first.** Bangladeshi Bangla, Bangladeshi courier and payment realities, Bangladeshi occasions, Bangladeshi office habits.
+- **Bangladesh first,** in the skills written for Bangladesh. Bangladeshi Bangla, Bangladeshi courier and payment realities, Bangladeshi occasions, Bangladeshi office habits.
 - **Honest by default.** No fake urgency, no health or whitening claims, no pressure tactics.
 - **Short and ready to use.** The output is something you can send or post as it is, after one read.
 

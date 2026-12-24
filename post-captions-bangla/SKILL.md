@@ -117,7 +117,7 @@ Under the options, only if needed, one short line in the language of the request
 
 - No `-টি` anywhere, notes included. No `কী`, no `নেই`.
 - No invented fact, quality word, year or promise. Every number, date and claim came from the user. A removed claim was not replaced by another.
-- The option labels and the `Missing:` or `Changed:` line are in the language of the request. A request in English with a Bangla caption still gets "Option 1, short" and "Missing: delivery charge" in English.
+- The labels (`Option 1, short`, `Missing:`, `Changed:`) stay in English. The text after `Missing:` or `Changed:` is in the language of the request: a request in English with a Bangla caption gets "Missing: delivery charge".
 - The captions first, nothing above them (except one line when you decline a request).
 - The first line works on its own. Short lines, never one paragraph.
 - Price and how to order are in the caption (for product and offer posts). Exactly one call to action.

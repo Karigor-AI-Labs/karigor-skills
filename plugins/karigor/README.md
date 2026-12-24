@@ -19,6 +19,8 @@ It needs no account and no API key. It has no server, no hooks and no scripts, o
 /plugin install karigor --marketplace Karigor-AI-Labs/karigor-skills
 ```
 
+This one-line form needs Claude Code 2.1.275 or later.
+
 ## Try it
 
 1. "Log this decision: we chose Postgres over MongoDB because refunds need transactions."

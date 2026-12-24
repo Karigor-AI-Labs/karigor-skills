@@ -6,7 +6,7 @@ All notable changes to Karigor Skills. Dates are in Dhaka time.
 
 - New plugin, `karigor` 0.1.0, in `plugins/karigor`: one install that adds `decision-log`, `business-email-english`, `customer-replies-bangla` and `post-captions-bangla` to Claude. Skills only: no server, no hooks, no scripts, no account. The three MCP skills are not in it, because they need a Karigor account.
 - New skill, `decision-log`: keeps a project's decisions, lessons, facts and open questions as dated Markdown files in the project itself, where a team can read them, with 10 test cases. It asks before it creates a folder, never stores a password or key, and marks a changed decision as replaced instead of erasing it. It is not Karigor Memory and connects to nothing.
-- `business-email-english` and `post-captions-bangla`: notes under the email or caption follow the language the user wrote the request in. In a test, an English request got its notes in Bangla.
+- `business-email-english` and `post-captions-bangla`: notes under the email or caption follow the language the user wrote the request in. In a test, an English request got its notes in Bangla. Email test case 4 now checks this.
 - New `.claude-plugin/marketplace.json`, so Claude Code can install the plugin from this repository.
 - New `scripts/sync-plugin.mjs`: copies the four skills into the plugin folder, and with `--check` fails if a copy differs from its source.
 
